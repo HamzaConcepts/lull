@@ -1,0 +1,11 @@
+{
+  "name": "lull",
+  "version": "1.0.0",
+  "description": "Mix a sound, run a focus session, keep a ledger. A static web app with no build step.",
+  "private": true,
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "test": "node tests/stats.test.js && node tests/focus.test.js"
+  },
+  "license": "MIT"
+}
