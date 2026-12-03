@@ -87,7 +87,7 @@
 
   function render(ctx) {
     root = ctx.body;
-    ctx.head.innerHTML = `<h1>Mix a sound</h1><p class="lede">Six layers, generated live in your browser. Raise the ones you want and leave the rest at zero.</p>`;
+    ctx.head.innerHTML = `<h1>Mix a sound for deep work</h1><p class="lede">Six layers, generated live in your browser. Raise the ones you want and leave the rest at zero.</p>`;
     L.setCaption('');
 
     root.innerHTML = `
